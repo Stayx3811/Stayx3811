@@ -136,7 +136,7 @@ Un bot qui surveille Vinted, eBay et Leboncoin, note chaque annonce sur 100 et m
 <td width="50%" valign="top">
 <a href="https://github.com/Stayx3811/ccna1-trainer"><img src="assets/projets/ccna-trainer.webp" width="100%" alt="CCNA 1 Trainer"></a>
 <br><b><a href="https://github.com/Stayx3811/ccna1-trainer">CCNA 1 Trainer</a></b><br>
-Mon outil de révision du CCNA 1 : 187 questions corrigées, un terminal Cisco simulé et des exercices de sous-réseaux.<br>
+Mon outil de révision du CCNA 1 : 453 questions corrigées, un terminal Cisco simulé et des exercices de sous-réseaux.<br>
 <sub>JavaScript, JSON, Python</sub>
 </td>
 </tr>
