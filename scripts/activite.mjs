@@ -1,4 +1,4 @@
-// Dessine la carte d'activite et le serpent a partir des chiffres publics de GitHub.
+// Dessine la carte d'activite et le serpent a partir des chiffres affiches sur le profil GitHub (prives compris, en nombre).
 // En ligne : GITHUB_TOKEN=... node scripts/activite.mjs dist
 // Hors ligne : node scripts/activite.mjs dist donnees.json
 import fs from 'node:fs';
@@ -31,7 +31,7 @@ function carte(t) {
   let x = 0; const W = 388, X = 432;
   const bar = langs.map(([, p, c]) => { const w = p / langs.reduce((a, l) => a + l[1], 0) * W, r = `<rect x="${(X + x).toFixed(1)}" y="58" width="${w.toFixed(1)}" height="12" fill="${c}"/>`; x += w; return r; }).join('');
   const leg = langs.map(([n, p, c], i) => `<g transform="translate(${X + (i % 3) * 132} ${98 + Math.floor(i / 3) * 28})"><circle cx="5" cy="-4" r="5" fill="${c}"/><text x="16" fill="${t.tx}" font-size="13">${n} <tspan fill="${t.t2}">${(p * 100).toFixed(p < 0.01 ? 1 : 0)} %</tspan></text></g>`).join('');
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 156" font-family="${FONT}" role="img" aria-label="${cal.totalContributions} contributions publiques sur 12 mois, ${actifs} jours actifs, ${best} jours de suite. Langages : ${langs.map(l => l[0]).join(', ')}."><rect x=".5" y=".5" width="845" height="155" rx="14" fill="${t.bg}" stroke="${t.bd}"/><text x="28" y="36" fill="${t.t2}" font-size="13" font-weight="600">Activité publique</text><text x="${X}" y="36" fill="${t.t2}" font-size="13" font-weight="600">Langages de mes dépôts</text>${s}<clipPath id="b"><rect x="${X}" y="58" width="${W}" height="12" rx="6"/></clipPath><g clip-path="url(#b)">${bar}</g>${leg}</svg>\n`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 156" font-family="${FONT}" role="img" aria-label="${cal.totalContributions} contributions publiques sur 12 mois, ${actifs} jours actifs, ${best} jours de suite. Langages : ${langs.map(l => l[0]).join(', ')}."><rect x=".5" y=".5" width="845" height="155" rx="14" fill="${t.bg}" stroke="${t.bd}"/><text x="28" y="36" fill="${t.t2}" font-size="13" font-weight="600">Mon activité</text><text x="${X}" y="36" fill="${t.t2}" font-size="13" font-weight="600">Langages de mes dépôts</text>${s}<clipPath id="b"><rect x="${X}" y="58" width="${W}" height="12" rx="6"/></clipPath><g clip-path="url(#b)">${bar}</g>${leg}</svg>\n`;
 }
 
 function serpent(t) {
