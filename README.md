@@ -122,7 +122,7 @@ Un siège et une filiale fictifs, reliés par un tunnel chiffré : dix machines 
 <td width="50%" valign="top">
 <a href="https://github.com/Stayx3811/homelab"><img src="assets/projets/homelab.webp" width="100%" alt="Homelab"></a>
 <br><b><a href="https://github.com/Stayx3811/homelab">Homelab</a></b><br>
-Un Dell Optiplex sous Debian qui fait tourner des modèles de langage et Wikipédia hors ligne, joignable seulement par VPN. Le dépôt contient le tableau de bord qui le surveille.<br>
+Un Dell Optiplex sous Debian qui fait tourner des modèles de langage et Wikipédia hors ligne, joignable seulement par VPN. Le dépôt contient un tableau de bord pour surveiller ce type de serveur.<br>
 <sub>Debian, Docker, Ollama, Tailscale</sub>
 </td>
 </tr>
