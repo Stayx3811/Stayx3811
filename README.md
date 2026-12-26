@@ -114,29 +114,29 @@ Un bureau façon macOS sur ordinateur, un écran d'accueil façon iOS sur télé
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://yanislameche.fr/?app=projets&p=infra-acme"><img src="assets/projets/infrastructure.webp" width="100%" alt="Schéma de l'infrastructure ACME.inc"></a>
-<br><b><a href="https://yanislameche.fr/?app=projets&p=infra-acme">Infrastructure d'entreprise sur deux sites</a></b><br>
-Un siège et une filiale fictifs, reliés par un tunnel chiffré : dix machines virtuelles sur un seul serveur Proxmox. Travail en binôme.<br>
-<sub>Proxmox, pfSense, Windows Server, Active Directory, Veeam</sub>
+<a href="https://github.com/Stayx3811/infra-acme"><img src="assets/projets/infrastructure.webp" width="100%" alt="Schéma de l'infrastructure ACME.inc"></a>
+<br><b><a href="https://github.com/Stayx3811/infra-acme">Infrastructure d'entreprise sur deux sites</a></b><br>
+Un siège et une filiale fictifs, reliés par un tunnel chiffré : dix machines virtuelles sur un seul serveur Proxmox. Travail en binôme. Le dépôt contient les schémas, le plan de test et les scripts de vérification.<br>
+<sub>Proxmox, pfSense, Windows Server, Active Directory, PowerShell</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://yanislameche.fr/?app=projets&p=homelab"><img src="assets/projets/homelab.webp" width="100%" alt="Homelab"></a>
-<br><b><a href="https://yanislameche.fr/?app=projets&p=homelab">Homelab</a></b><br>
-Un Dell Optiplex sous Debian qui fait tourner des modèles de langage et Wikipédia hors ligne, joignable seulement par VPN.<br>
+<a href="https://github.com/Stayx3811/homelab"><img src="assets/projets/homelab.webp" width="100%" alt="Homelab"></a>
+<br><b><a href="https://github.com/Stayx3811/homelab">Homelab</a></b><br>
+Un Dell Optiplex sous Debian qui fait tourner des modèles de langage et Wikipédia hors ligne, joignable seulement par VPN. Le dépôt contient le tableau de bord qui le surveille.<br>
 <sub>Debian, Docker, Ollama, Tailscale</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://yanislameche.fr/?app=projets&p=deal-sniper"><img src="assets/projets/deal-sniper.webp" width="100%" alt="deal-sniper"></a>
-<br><b><a href="https://yanislameche.fr/?app=projets&p=deal-sniper">deal-sniper</a></b><br>
+<a href="https://github.com/Stayx3811/deal-sniper-public"><img src="assets/projets/deal-sniper.webp" width="100%" alt="deal-sniper"></a>
+<br><b><a href="https://github.com/Stayx3811/deal-sniper-public">deal-sniper</a></b><br>
 Un bot qui surveille Vinted, eBay et Leboncoin, note chaque annonce sur 100 et m'alerte sur Discord, sur iPhone et par mail.<br>
 <sub>Python, API eBay, systemd</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://yanislameche.fr/?app=projets&p=ccna-trainer"><img src="assets/projets/ccna-trainer.webp" width="100%" alt="CCNA 1 Trainer"></a>
-<br><b><a href="https://yanislameche.fr/?app=projets&p=ccna-trainer">CCNA 1 Trainer</a></b><br>
-Mon outil de révision du CCNA 1 : 539 QCM, un terminal Cisco simulé et des exercices de sous-réseaux.<br>
+<a href="https://github.com/Stayx3811/ccna1-trainer"><img src="assets/projets/ccna-trainer.webp" width="100%" alt="CCNA 1 Trainer"></a>
+<br><b><a href="https://github.com/Stayx3811/ccna1-trainer">CCNA 1 Trainer</a></b><br>
+Mon outil de révision du CCNA 1 : 187 questions corrigées, un terminal Cisco simulé et des exercices de sous-réseaux.<br>
 <sub>JavaScript, JSON, Python</sub>
 </td>
 </tr>
