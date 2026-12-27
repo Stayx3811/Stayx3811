@@ -16,7 +16,7 @@
 
 ## <img src="assets/icones/profil.svg" width="22" height="22" alt=""> À propos
 
-Bonjour, je suis Yanis. J'apprends à construire des réseaux d'entreprise, à les surveiller et à les protéger. Je viens de Bourg-en-Bresse et ce domaine m'intéresse depuis le lycée.
+Bonjour, je suis Yanis. J'apprends à construire des réseaux d'entreprise, à les surveiller et à les protéger.
 
 <table>
 <tr>
