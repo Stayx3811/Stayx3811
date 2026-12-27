@@ -25,7 +25,7 @@ Bonjour, je suis Yanis. J'apprends à construire des réseaux d'entreprise, à l
 </tr>
 <tr>
 <td nowrap width="140"><img src="assets/icones/alternance.svg" width="18" height="18" align="absmiddle" alt=""> <b>Alternance</b></td>
-<td>Technicien réseaux et télécoms chez AMGCOM. J'installe la téléphonie des clients, je configure leurs routeurs et je les dépanne.</td>
+<td>Technicien réseaux et télécoms chez AMGCOM. J'installe la téléphonie des clients, je configure leurs routeurs et je les dépanne en cas de besoin.</td>
 </tr>
 <tr>
 <td nowrap width="140"><img src="assets/icones/aura.svg" width="18" height="18" align="absmiddle" alt=""> <b>Projet</b></td>
